@@ -1,0 +1,22 @@
+# Core deep learning stack
+torch>=2.2,<2.4
+torchtext>=0.17,<0.19        # basic_english tokenizer and vocabulary (LSTM); requires a matching torch release
+transformers>=4.39,<4.45     # bert-base-uncased / deberta-v3-base fine-tuning
+safetensors>=0.4
+onnx>=1.15                   # ONNX export for the desktop application
+
+# Data handling and evaluation
+pandas>=2.0
+numpy>=1.24,<2.0
+scikit-learn>=1.3
+
+# Experiment tracking and utilities
+wandb>=0.16
+matplotlib>=3.8
+tqdm>=4.66
+requests>=2.31
+nltk>=3.8
+spacy>=3.7
+
+# Preprocessing (grammar correction, see paper Section 4.2)
+language-tool-python>=2.7

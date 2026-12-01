@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Experiment tracking and outputs
+wandb/
+logs/
+results/
+checkpoints/
+
+# Data and model artefacts (not redistributed)
+data/
+*.csv
+*.zip
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# .NET / Visual Studio
+app/**/bin/
+app/**/obj/
+.vs/
+*.user
+*.suo
+
+# Secrets
+appdata.json
+.env

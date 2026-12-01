@@ -1,0 +1,6 @@
+{
+	"Key": "<32-character AES key used to encrypt account passwords>",
+	"ConnectionString": "<Azure SQL / SQL Server connection string>",
+	"StorageKey": "<Azure Storage account key>",
+	"StorageConnectionString": "<Azure Blob Storage connection string>"
+}
